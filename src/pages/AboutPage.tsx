@@ -5,7 +5,7 @@ export default function AboutPage() {
   return (
     <section className="flex-1 px-2 sm:px-6">
       <h1 className="mb-8 text-4xl font-semibold md:mb-16 md:text-5xl">
-        Know Who <span className="text-[var(--color-primary-base)]">I'm.</span>
+        Know Who <span className="text-[var(--color-primary-base)]">I am.</span>
       </h1>
 
       <div className="grid gap-4 text-sm sm:text-base md:text-lg lg:grid-cols-[1fr_auto] lg:gap-10">
